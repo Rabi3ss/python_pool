@@ -1,7 +1,7 @@
 def ft_seed_inventory(seed_type: str, quantity: int, unit: str):
     up = seed_type.capitalize()
     if (unit == "packets"):
-        print(up, "seeds:", quantity, "availbale") 
+        print(up, "seeds:", quantity, "available") 
     elif (unit == "grams"):
         print(up, "seeds:", quantity, "grams total")
     elif (unit == "area"):
